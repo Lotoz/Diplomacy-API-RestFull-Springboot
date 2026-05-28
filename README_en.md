@@ -85,3 +85,5 @@ A detailed PDF manual containing the full rules of the game is available in this
 - Spring Boot
 - Swagger / OpenAPI 3
 - SQLite Database
+
+Developed with ❤️ by Lotoz

@@ -85,3 +85,5 @@ En este repositorio se encuentra un manual en pdf del juego con las reglas a det
 - SpringBoot
 - Swagger
 - Base de datos SQlite
+
+Desarrollado con ❤️ por Lotoz
